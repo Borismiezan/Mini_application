@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini Music App — Deezer</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Mini Music App (Deezer)</h1>
+      <p>Recherchez des morceaux et écoutez l'aperçu de 30s.</p>
+    </header>
+
+    <main class="container">
+      <section class="search">
+        <form id="searchForm">
+          <input id="query" placeholder="Rechercher un artiste, titre ou album" aria-label="Rechercher" />
+          <button type="submit">Rechercher</button>
+        </form>
+      </section>
+
+      <section id="results" class="results"></section>
+    </main>
+
+    <footer class="site-footer">
+      <small>Mini Music App — Données via l'API publique Deezer</small>
+    </footer>
+    <div id="player" class="player hidden" aria-hidden="true">
+      <img id="playerCover" class="player-cover" src="" alt="cover" />
+      <div class="player-info">
+        <div id="playerTitle" class="player-title"></div>
+        <div id="playerArtist" class="player-artist"></div>
+      </div>
+      <button id="playerToggle" class="btn player-btn" aria-label="Play">▶︎</button>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
